@@ -170,9 +170,9 @@ const terminalLines = [
   '}',
   '',
   'миссия: улыбаться вместе каждый день',
-  'связь: навсегда ♡',
+  'связь: навсегда',
   '',
-  'всё получилось. ♡',
+  'всё получилось.',
 ];
 
 function startTerminal() {
@@ -241,7 +241,7 @@ function renderTracks() {
    if (currentTrackId === track.id && !audio.paused) {
   play.innerHTML = '<span class="pause-icon"><i></i><i></i></span>';
 } else {
-  play.textContent = '▶';
+  play.innerHTML = '<svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>';
 }
     play.setAttribute('aria-label', `Включить ${track.name}`);
     play.addEventListener('click', () => playTrack(track.id));
@@ -537,7 +537,7 @@ $('#enter').addEventListener('click', async () => {
 
     await playTrack(track.id);
   } else {
-    notify('Добро пожаловать в наше маленькое пространство ♡');
+    notify('Добро пожаловать в наше маленькое пространство');
   }
 });
 
